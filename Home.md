@@ -2,4 +2,4 @@
 
 *Simple workout trainer that puts your privacy first*
 
-* [How-to create an exercise video](How-to create an exercise video)
+* [How-to create an exercise video](How-to-create-an-exercise-video)
