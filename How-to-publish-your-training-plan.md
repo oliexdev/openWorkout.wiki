@@ -17,7 +17,7 @@ _Please make sure that your have the rights to publish the content of your train
 
 1. Login in your GitHub account
 2. Fork the openWorkout project
-3. Upload the exported training `.zip` file in the `pkg` folder to your forked openWorkout project
+3. Upload the exported training `.zip` file in the `pkg` folder of your forked openWorkout project via the GitHub website or using git command line tool
 4. Create a pull request using the `publish training` template
 
 If you have a question, don't hesitate to open an issue on GitHub or contact me via e-mail at olie.xdev@googlemail.com
