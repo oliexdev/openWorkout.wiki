@@ -4,7 +4,7 @@ _Please make sure that your have the rights to publish the content of your train
 
 * Installed [openWorkout](https://github.com/oliexdev/openWorkout) app
 * [GitHub](https://github.com/) account
-* Git
+* [Git](https://git-scm.com/) (optional)
 
 ## Export your training
 
