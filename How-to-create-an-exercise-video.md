@@ -6,7 +6,7 @@
 
 ## Import model/animation to Blender
 
-Open Blender and the openScale setting blender file. To import the model into Blender, download the (animated) character as fbx format and import it via File->Import->FBX(*.fbx). Rename the `Armature` name in the Scene Collection as you want.
+Open Blender and the openWorkout setting blender file. To import the model into Blender, download the (animated) character as fbx format and import it via File->Import->FBX(*.fbx). Rename the `Armature` name in the Scene Collection as you want.
 
 ## Animate the character
 
