@@ -2,7 +2,7 @@
 
 * Install [Blender](https://www.blender.org/) >= 2.8
 * Register and Download at [Adobe Mixamo](https://www.mixamo.com) a character (I used Sophie and David) and optional with some predefined Animations 
-* Download [openScale setting](https://github.com/oliexdev/openWorkout/raw/master/docs/openWorkout_setting.blend) blender file
+* Download [openWorkout setting](https://github.com/oliexdev/openWorkout/raw/master/docs/openWorkout_setting.blend) blender file
 
 ## Import model/animation to Blender
 
